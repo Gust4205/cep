@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet">
+    <title>Ingressos - SCCP</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="Corinthians_simbolo.png" alt="Escudo Corinthians" width="80">
+            <h1>Compra de Ingressos</h1>
+            <p>Fiel Torcedor - Neo Química Arena</p>
+        </header>
+
+        <form action="#" method="post">
+            <!-- SEÇÃO: DADOS PESSOAIS -->
+            <div class="form-group">
+                <label for="Nome">Nome Completo:</label>
+                <input type="text" id="Nome" name="nome" placeholder="Digite seu nome completo" required>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="email@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="celular">Celular:</label>
+                    <input type="tel" id="celular" name="celular" placeholder="(11) 99999-9999" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="CPF">CPF:</label>
+                    <input type="text" id="CPF" name="cpf" placeholder="123.123.123-12" required>
+                </div>
+                <div class="form-group">
+                    <label for="cep">CEP:</label>
+                    <input type="text" id="cep" name="cep" placeholder="12345-678" required class="input-texto">
+                </div>
+            </div>
+
+            <!-- SEÇÃO: ENDEREÇO (Unificado) -->
+            <div class="form-row">
+                <div class="form-group" style="flex: 3;">
+                    <label for="rua">Rua/Logradouro:</label>
+                    <input type="text" id="rua" name="rua" placeholder="Nome da rua" required class="input-texto">
+                </div>
+                <div class="form-group" style="flex: 1;">
+                    <label for="numero">Nº:</label>
+                    <input type="number" id="numero" name="numero" placeholder="123" required class="input-texto">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="bairro">Bairro:</label>
+                    <input type="text" id="bairro" name="bairro" placeholder="Seu bairro" required class="input-texto">
+                </div>
+                <div class="form-group" style="flex: 2;">
+                    <label for="cidade">Cidade:</label>
+                    <input type="text" id="cidade" name="cidade" placeholder="Sua cidade" required class="input-texto">
+                </div>
+                <div class="form-group" style="flex: 1;">
+                    <label for="estado">Estado:</label>
+                    <select id="estado" name="estado" required>
+                        <option value="AC">AC</option>
+                        <option value="AL">AL</option>
+                        <option value="AP">AP</option>
+                        <option value="AM">AM</option>
+                        <option value="BA">BA</option>
+                        <option value="CE">CE</option>
+                        <option value="DF">DF</option>
+                        <option value="ES">ES</option>
+                        <option value="GO">GO</option>
+                        <option value="MA">MA</option>
+                        <option value="MT">MT</option>
+                        <option value="MS">MS</option>
+                        <option value="MG">MG</option>
+                        <option value="PA">PA</option>
+                        <option value="PB">PB</option>
+                        <option value="PR">PR</option>
+                        <option value="PE">PE</option>
+                        <option value="PI">PI</option>
+                        <option value="RJ">RJ</option>
+                        <option value="RN">RN</option>
+                        <option value="RS">RS</option>
+                        <option value="RO">RO</option>
+                        <option value="RR">RR</option>
+                        <option value="SC">SC</option>
+                        <option value="SP" selected>SP</option>
+                        <option value="SE">SE</option>
+                        <option value="TO">TO</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- SEÇÃO: SETOR E PAGAMENTO -->
+            <div class="form-group">
+                <label for="lugares">Escolha seu Setor:</label>
+                <select name="lugares" id="lugares" required>
+                    <option value="norte">Setor Norte (Engov)</option>
+                    <option value="sul">Setor Sul (Doril)</option>
+                    <option value="leste">Setor Leste (Neosaldina/Epocler)</option>
+                    <option value="oeste">Setor Oeste (Buscopan/Benegrip)</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group" style="flex: 2;">
+                    <label for="num">Número do Cartão:</label>
+                    <input type="text" id="num" name="cartao_num" placeholder="0000 0000 0000 0000" required>
+                </div>
+                <div class="form-group" style="flex: 1;">
+                    <label for="senha_cartao">Senha (6 dígitos):</label>
+                    <input type="password" id="senha_cartao" name="senha_cartao" placeholder="****" maxlength="6" required>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-submit">Finalizar Compra</button>
+        </form>
+    </div>
+</body>
+</html>
